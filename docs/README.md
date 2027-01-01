@@ -15,6 +15,7 @@ Everything else in this folder is a deeper reference for a specific area, reache
 Source of truth for worldbuilding. Does not change with code.
 
 - `LORE_BIBLE.md` — canon characters, timeline, locations (Rev 7)
+- `NEW_LORE_BIBLE.md` — readable guide to the lore the game added after the original 170-entry Loredex, with a list of canon conflicts to settle (hand-maintained)
 
 ## `design/` — active design specs
 Docs describing current design intent for systems still in flight. Each is still live; the bible's §4/§5/§7 appendices link here.
